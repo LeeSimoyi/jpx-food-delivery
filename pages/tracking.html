@@ -139,8 +139,13 @@
       flex-direction:column;
       gap:0;
     }
-    .tl-step{display:flex;gap:14px;padding-bottom:22px;position:relative}
-    .tl-step:last-child{padding-bottom:0}
+    .tl-step{
+      display:flex;
+      gap:14px;
+      padding-bottom:22px;
+      position:relative;
+    }
+    .tl-step:last-child{padding-bottom:0;}
     .tl-step::before{content:'';position:absolute;left:18px;top:38px;bottom:0;width:2px;background:var(--gray)}
     .tl-step:last-child::before{display:none}
     .tl-step.done::before{background:var(--primary)}
