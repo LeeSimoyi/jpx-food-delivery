@@ -146,8 +146,16 @@
       position:relative;
     }
     .tl-step:last-child{padding-bottom:0;}
-    .tl-step::before{content:'';position:absolute;left:18px;top:38px;bottom:0;width:2px;background:var(--gray)}
-    .tl-step:last-child::before{display:none}
+    .tl-step::before{
+      content:'';
+      position:absolute;
+      left:18px;
+      top:38px;
+      bottom:0;
+      width:2px;
+      background:var(--gray);
+    }
+    .tl-step:last-child::before{display:none;}
     .tl-step.done::before{background:var(--primary)}
     .tl-circle{width:38px;height:38px;border-radius:50%;border:3px solid var(--gray);background:var(--white);display:flex;align-items:center;justify-content:center;font-size:.82rem;color:var(--gray2);flex-shrink:0;z-index:1;transition:all .4s}
     .tl-step.done .tl-circle{border-color:var(--primary);background:var(--primary);color:var(--white)}
